@@ -1,0 +1,25 @@
+# Build output of tools/run.ps1 and tools/verify.sh
+build/
+
+# Compiled binaries and objects
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+*.gch
+*.pch
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Editor and OS noise
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

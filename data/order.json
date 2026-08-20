@@ -1,0 +1,1650 @@
+[
+  {
+    "index": 1,
+    "day": 1,
+    "id": "17",
+    "slug": "letter-combinations-of-a-phone-number",
+    "title": "Letter Combinations of a Phone Number",
+    "difficulty": "Medium",
+    "group": "Backtracking",
+    "tags": [
+      "hash-table",
+      "string",
+      "backtracking"
+    ],
+    "slot": 1,
+    "dir": "day01-1-0017-letter-combinations-of-a-phone-number"
+  },
+  {
+    "index": 2,
+    "day": 1,
+    "id": "22",
+    "slug": "generate-parentheses",
+    "title": "Generate Parentheses",
+    "difficulty": "Medium",
+    "group": "Backtracking",
+    "tags": [
+      "string",
+      "dynamic-programming",
+      "backtracking",
+      "bracket-sequences"
+    ],
+    "slot": 2,
+    "dir": "day01-2-0022-generate-parentheses"
+  },
+  {
+    "index": 3,
+    "day": 1,
+    "id": "39",
+    "slug": "combination-sum",
+    "title": "Combination Sum",
+    "difficulty": "Medium",
+    "group": "Backtracking",
+    "tags": [
+      "array",
+      "backtracking"
+    ],
+    "slot": 3,
+    "dir": "day01-3-0039-combination-sum"
+  },
+  {
+    "index": 4,
+    "day": 1,
+    "id": "46",
+    "slug": "permutations",
+    "title": "Permutations",
+    "difficulty": "Medium",
+    "group": "Backtracking",
+    "tags": [
+      "array",
+      "backtracking"
+    ],
+    "slot": 4,
+    "dir": "day01-4-0046-permutations"
+  },
+  {
+    "index": 5,
+    "day": 1,
+    "id": "51",
+    "slug": "n-queens",
+    "title": "N-Queens",
+    "difficulty": "Hard",
+    "group": "Backtracking",
+    "tags": [
+      "array",
+      "backtracking",
+      "algorithm-x"
+    ],
+    "slot": 5,
+    "dir": "day01-5-0051-n-queens"
+  },
+  {
+    "index": 6,
+    "day": 2,
+    "id": "78",
+    "slug": "subsets",
+    "title": "Subsets",
+    "difficulty": "Medium",
+    "group": "Backtracking",
+    "tags": [
+      "array",
+      "backtracking",
+      "bit-manipulation"
+    ],
+    "slot": 1,
+    "dir": "day02-1-0078-subsets"
+  },
+  {
+    "index": 7,
+    "day": 2,
+    "id": "79",
+    "slug": "word-search",
+    "title": "Word Search",
+    "difficulty": "Medium",
+    "group": "Backtracking",
+    "tags": [
+      "array",
+      "string",
+      "backtracking",
+      "depth-first-search",
+      "matrix"
+    ],
+    "slot": 2,
+    "dir": "day02-2-0079-word-search"
+  },
+  {
+    "index": 8,
+    "day": 2,
+    "id": "131",
+    "slug": "palindrome-partitioning",
+    "title": "Palindrome Partitioning",
+    "difficulty": "Medium",
+    "group": "Backtracking",
+    "tags": [
+      "string",
+      "dynamic-programming",
+      "backtracking"
+    ],
+    "slot": 3,
+    "dir": "day02-3-0131-palindrome-partitioning"
+  },
+  {
+    "index": 9,
+    "day": 2,
+    "id": "4",
+    "slug": "median-of-two-sorted-arrays",
+    "title": "Median of Two Sorted Arrays",
+    "difficulty": "Hard",
+    "group": "Binary Search",
+    "tags": [
+      "array",
+      "binary-search",
+      "divide-and-conquer"
+    ],
+    "slot": 4,
+    "dir": "day02-4-0004-median-of-two-sorted-arrays"
+  },
+  {
+    "index": 10,
+    "day": 2,
+    "id": "33",
+    "slug": "search-in-rotated-sorted-array",
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "group": "Binary Search",
+    "tags": [
+      "array",
+      "binary-search"
+    ],
+    "slot": 5,
+    "dir": "day02-5-0033-search-in-rotated-sorted-array"
+  },
+  {
+    "index": 11,
+    "day": 3,
+    "id": "34",
+    "slug": "find-first-and-last-position-of-element-in-sorted-array",
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "difficulty": "Medium",
+    "group": "Binary Search",
+    "tags": [
+      "array",
+      "binary-search"
+    ],
+    "slot": 1,
+    "dir": "day03-1-0034-find-first-and-last-position-of-element-in-sorted-array"
+  },
+  {
+    "index": 12,
+    "day": 3,
+    "id": "35",
+    "slug": "search-insert-position",
+    "title": "Search Insert Position",
+    "difficulty": "Easy",
+    "group": "Binary Search",
+    "tags": [
+      "array",
+      "binary-search"
+    ],
+    "slot": 2,
+    "dir": "day03-2-0035-search-insert-position"
+  },
+  {
+    "index": 13,
+    "day": 3,
+    "id": "74",
+    "slug": "search-a-2d-matrix",
+    "title": "Search a 2D Matrix",
+    "difficulty": "Medium",
+    "group": "Binary Search",
+    "tags": [
+      "array",
+      "binary-search",
+      "matrix"
+    ],
+    "slot": 3,
+    "dir": "day03-3-0074-search-a-2d-matrix"
+  },
+  {
+    "index": 14,
+    "day": 3,
+    "id": "124",
+    "slug": "binary-tree-maximum-path-sum",
+    "title": "Binary Tree Maximum Path Sum",
+    "difficulty": "Hard",
+    "group": "Binary Search",
+    "tags": [
+      "dynamic-programming",
+      "tree",
+      "depth-first-search",
+      "binary-tree",
+      "dp-on-trees"
+    ],
+    "slot": 4,
+    "dir": "day03-4-0124-binary-tree-maximum-path-sum"
+  },
+  {
+    "index": 15,
+    "day": 3,
+    "id": "153",
+    "slug": "find-minimum-in-rotated-sorted-array",
+    "title": "Find Minimum in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "group": "Binary Search",
+    "tags": [
+      "array",
+      "binary-search"
+    ],
+    "slot": 5,
+    "dir": "day03-5-0153-find-minimum-in-rotated-sorted-array"
+  },
+  {
+    "index": 16,
+    "day": 4,
+    "id": "94",
+    "slug": "binary-tree-inorder-traversal",
+    "title": "Binary Tree Inorder Traversal",
+    "difficulty": "Easy",
+    "group": "Binary Tree",
+    "tags": [
+      "stack",
+      "tree",
+      "depth-first-search",
+      "binary-tree"
+    ],
+    "slot": 1,
+    "dir": "day04-1-0094-binary-tree-inorder-traversal"
+  },
+  {
+    "index": 17,
+    "day": 4,
+    "id": "98",
+    "slug": "validate-binary-search-tree",
+    "title": "Validate Binary Search Tree",
+    "difficulty": "Medium",
+    "group": "Binary Tree",
+    "tags": [
+      "tree",
+      "depth-first-search",
+      "binary-search-tree",
+      "binary-tree"
+    ],
+    "slot": 2,
+    "dir": "day04-2-0098-validate-binary-search-tree"
+  },
+  {
+    "index": 18,
+    "day": 4,
+    "id": "101",
+    "slug": "symmetric-tree",
+    "title": "Symmetric Tree",
+    "difficulty": "Easy",
+    "group": "Binary Tree",
+    "tags": [
+      "tree",
+      "depth-first-search",
+      "breadth-first-search",
+      "binary-tree"
+    ],
+    "slot": 3,
+    "dir": "day04-3-0101-symmetric-tree"
+  },
+  {
+    "index": 19,
+    "day": 4,
+    "id": "102",
+    "slug": "binary-tree-level-order-traversal",
+    "title": "Binary Tree Level Order Traversal",
+    "difficulty": "Medium",
+    "group": "Binary Tree",
+    "tags": [
+      "tree",
+      "breadth-first-search",
+      "binary-tree"
+    ],
+    "slot": 4,
+    "dir": "day04-4-0102-binary-tree-level-order-traversal"
+  },
+  {
+    "index": 20,
+    "day": 4,
+    "id": "104",
+    "slug": "maximum-depth-of-binary-tree",
+    "title": "Maximum Depth of Binary Tree",
+    "difficulty": "Easy",
+    "group": "Binary Tree",
+    "tags": [
+      "tree",
+      "depth-first-search",
+      "breadth-first-search",
+      "binary-tree"
+    ],
+    "slot": 5,
+    "dir": "day04-5-0104-maximum-depth-of-binary-tree"
+  },
+  {
+    "index": 21,
+    "day": 5,
+    "id": "105",
+    "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "difficulty": "Medium",
+    "group": "Binary Tree",
+    "tags": [
+      "array",
+      "hash-table",
+      "divide-and-conquer",
+      "tree",
+      "binary-tree"
+    ],
+    "slot": 1,
+    "dir": "day05-1-0105-construct-binary-tree-from-preorder-and-inorder-traversal"
+  },
+  {
+    "index": 22,
+    "day": 5,
+    "id": "108",
+    "slug": "convert-sorted-array-to-binary-search-tree",
+    "title": "Convert Sorted Array to Binary Search Tree",
+    "difficulty": "Easy",
+    "group": "Binary Tree",
+    "tags": [
+      "array",
+      "divide-and-conquer",
+      "tree",
+      "binary-search-tree",
+      "binary-tree"
+    ],
+    "slot": 2,
+    "dir": "day05-2-0108-convert-sorted-array-to-binary-search-tree"
+  },
+  {
+    "index": 23,
+    "day": 5,
+    "id": "114",
+    "slug": "flatten-binary-tree-to-linked-list",
+    "title": "Flatten Binary Tree to Linked List",
+    "difficulty": "Medium",
+    "group": "Binary Tree",
+    "tags": [
+      "linked-list",
+      "stack",
+      "tree",
+      "depth-first-search",
+      "binary-tree"
+    ],
+    "slot": 3,
+    "dir": "day05-3-0114-flatten-binary-tree-to-linked-list"
+  },
+  {
+    "index": 24,
+    "day": 5,
+    "id": "199",
+    "slug": "binary-tree-right-side-view",
+    "title": "Binary Tree Right Side View",
+    "difficulty": "Medium",
+    "group": "Binary Tree",
+    "tags": [
+      "tree",
+      "depth-first-search",
+      "breadth-first-search",
+      "binary-tree"
+    ],
+    "slot": 4,
+    "dir": "day05-4-0199-binary-tree-right-side-view"
+  },
+  {
+    "index": 25,
+    "day": 5,
+    "id": "226",
+    "slug": "invert-binary-tree",
+    "title": "Invert Binary Tree",
+    "difficulty": "Easy",
+    "group": "Binary Tree",
+    "tags": [
+      "tree",
+      "depth-first-search",
+      "breadth-first-search",
+      "binary-tree"
+    ],
+    "slot": 5,
+    "dir": "day05-5-0226-invert-binary-tree"
+  },
+  {
+    "index": 26,
+    "day": 6,
+    "id": "230",
+    "slug": "kth-smallest-element-in-a-bst",
+    "title": "Kth Smallest Element in a BST",
+    "difficulty": "Medium",
+    "group": "Binary Tree",
+    "tags": [
+      "tree",
+      "depth-first-search",
+      "binary-search-tree",
+      "binary-tree"
+    ],
+    "slot": 1,
+    "dir": "day06-1-0230-kth-smallest-element-in-a-bst"
+  },
+  {
+    "index": 27,
+    "day": 6,
+    "id": "236",
+    "slug": "lowest-common-ancestor-of-a-binary-tree",
+    "title": "Lowest Common Ancestor of a Binary Tree",
+    "difficulty": "Medium",
+    "group": "Binary Tree",
+    "tags": [
+      "tree",
+      "depth-first-search",
+      "binary-tree",
+      "binary-lifting",
+      "lowest-common-ancestor"
+    ],
+    "slot": 2,
+    "dir": "day06-2-0236-lowest-common-ancestor-of-a-binary-tree"
+  },
+  {
+    "index": 28,
+    "day": 6,
+    "id": "437",
+    "slug": "path-sum-iii",
+    "title": "Path Sum III",
+    "difficulty": "Medium",
+    "group": "Binary Tree",
+    "tags": [
+      "tree",
+      "depth-first-search",
+      "binary-tree"
+    ],
+    "slot": 3,
+    "dir": "day06-3-0437-path-sum-iii"
+  },
+  {
+    "index": 29,
+    "day": 6,
+    "id": "543",
+    "slug": "diameter-of-binary-tree",
+    "title": "Diameter of Binary Tree",
+    "difficulty": "Easy",
+    "group": "Binary Tree",
+    "tags": [
+      "tree",
+      "depth-first-search",
+      "binary-tree",
+      "dp-on-trees"
+    ],
+    "slot": 4,
+    "dir": "day06-4-0543-diameter-of-binary-tree"
+  },
+  {
+    "index": 30,
+    "day": 6,
+    "id": "5",
+    "slug": "longest-palindromic-substring",
+    "title": "Longest Palindromic Substring",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "two-pointers",
+      "string",
+      "dynamic-programming",
+      "manacher"
+    ],
+    "slot": 5,
+    "dir": "day06-5-0005-longest-palindromic-substring"
+  },
+  {
+    "index": 31,
+    "day": 7,
+    "id": "32",
+    "slug": "longest-valid-parentheses",
+    "title": "Longest Valid Parentheses",
+    "difficulty": "Hard",
+    "group": "Dynamic Programming",
+    "tags": [
+      "string",
+      "dynamic-programming",
+      "stack",
+      "bracket-sequences"
+    ],
+    "slot": 1,
+    "dir": "day07-1-0032-longest-valid-parentheses"
+  },
+  {
+    "index": 32,
+    "day": 7,
+    "id": "62",
+    "slug": "unique-paths",
+    "title": "Unique Paths",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "math",
+      "dynamic-programming",
+      "combinatorics"
+    ],
+    "slot": 2,
+    "dir": "day07-2-0062-unique-paths"
+  },
+  {
+    "index": 33,
+    "day": 7,
+    "id": "64",
+    "slug": "minimum-path-sum",
+    "title": "Minimum Path Sum",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "array",
+      "dynamic-programming",
+      "matrix"
+    ],
+    "slot": 3,
+    "dir": "day07-3-0064-minimum-path-sum"
+  },
+  {
+    "index": 34,
+    "day": 7,
+    "id": "70",
+    "slug": "climbing-stairs",
+    "title": "Climbing Stairs",
+    "difficulty": "Easy",
+    "group": "Dynamic Programming",
+    "tags": [
+      "math",
+      "dynamic-programming",
+      "memoization"
+    ],
+    "slot": 4,
+    "dir": "day07-4-0070-climbing-stairs"
+  },
+  {
+    "index": 35,
+    "day": 7,
+    "id": "72",
+    "slug": "edit-distance",
+    "title": "Edit Distance",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "string",
+      "dynamic-programming"
+    ],
+    "slot": 5,
+    "dir": "day07-5-0072-edit-distance"
+  },
+  {
+    "index": 36,
+    "day": 8,
+    "id": "118",
+    "slug": "pascals-triangle",
+    "title": "Pascal's Triangle",
+    "difficulty": "Easy",
+    "group": "Dynamic Programming",
+    "tags": [
+      "array",
+      "dynamic-programming"
+    ],
+    "slot": 1,
+    "dir": "day08-1-0118-pascals-triangle"
+  },
+  {
+    "index": 37,
+    "day": 8,
+    "id": "139",
+    "slug": "word-break",
+    "title": "Word Break",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "array",
+      "hash-table",
+      "string",
+      "dynamic-programming",
+      "trie",
+      "memoization",
+      "brute-force-search"
+    ],
+    "slot": 2,
+    "dir": "day08-2-0139-word-break"
+  },
+  {
+    "index": 38,
+    "day": 8,
+    "id": "152",
+    "slug": "maximum-product-subarray",
+    "title": "Maximum Product Subarray",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "array",
+      "dynamic-programming"
+    ],
+    "slot": 3,
+    "dir": "day08-3-0152-maximum-product-subarray"
+  },
+  {
+    "index": 39,
+    "day": 8,
+    "id": "198",
+    "slug": "house-robber",
+    "title": "House Robber",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "array",
+      "dynamic-programming"
+    ],
+    "slot": 4,
+    "dir": "day08-4-0198-house-robber"
+  },
+  {
+    "index": 40,
+    "day": 8,
+    "id": "279",
+    "slug": "perfect-squares",
+    "title": "Perfect Squares",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "math",
+      "dynamic-programming",
+      "breadth-first-search",
+      "knapsack-problem",
+      "complete-knapsack"
+    ],
+    "slot": 5,
+    "dir": "day08-5-0279-perfect-squares"
+  },
+  {
+    "index": 41,
+    "day": 9,
+    "id": "300",
+    "slug": "longest-increasing-subsequence",
+    "title": "Longest Increasing Subsequence",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "array",
+      "binary-search",
+      "dynamic-programming",
+      "longest-increasing-subsequence"
+    ],
+    "slot": 1,
+    "dir": "day09-1-0300-longest-increasing-subsequence"
+  },
+  {
+    "index": 42,
+    "day": 9,
+    "id": "322",
+    "slug": "coin-change",
+    "title": "Coin Change",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "array",
+      "dynamic-programming",
+      "breadth-first-search",
+      "knapsack-problem",
+      "complete-knapsack"
+    ],
+    "slot": 2,
+    "dir": "day09-2-0322-coin-change"
+  },
+  {
+    "index": 43,
+    "day": 9,
+    "id": "416",
+    "slug": "partition-equal-subset-sum",
+    "title": "Partition Equal Subset Sum",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "array",
+      "dynamic-programming",
+      "knapsack-problem",
+      "0-1-knapsack"
+    ],
+    "slot": 3,
+    "dir": "day09-3-0416-partition-equal-subset-sum"
+  },
+  {
+    "index": 44,
+    "day": 9,
+    "id": "1143",
+    "slug": "longest-common-subsequence",
+    "title": "Longest Common Subsequence",
+    "difficulty": "Medium",
+    "group": "Dynamic Programming",
+    "tags": [
+      "string",
+      "dynamic-programming",
+      "longest-common-subsequence"
+    ],
+    "slot": 4,
+    "dir": "day09-4-1143-longest-common-subsequence"
+  },
+  {
+    "index": 45,
+    "day": 9,
+    "id": "200",
+    "slug": "number-of-islands",
+    "title": "Number of Islands",
+    "difficulty": "Medium",
+    "group": "Graph",
+    "tags": [
+      "array",
+      "depth-first-search",
+      "breadth-first-search",
+      "union-find",
+      "matrix"
+    ],
+    "slot": 5,
+    "dir": "day09-5-0200-number-of-islands"
+  },
+  {
+    "index": 46,
+    "day": 10,
+    "id": "207",
+    "slug": "course-schedule",
+    "title": "Course Schedule",
+    "difficulty": "Medium",
+    "group": "Graph",
+    "tags": [
+      "depth-first-search",
+      "breadth-first-search",
+      "graph",
+      "topological-sort",
+      "directed-acyclic-graph"
+    ],
+    "slot": 1,
+    "dir": "day10-1-0207-course-schedule"
+  },
+  {
+    "index": 47,
+    "day": 10,
+    "id": "994",
+    "slug": "rotting-oranges",
+    "title": "Rotting Oranges",
+    "difficulty": "Medium",
+    "group": "Graph",
+    "tags": [
+      "array",
+      "breadth-first-search",
+      "matrix"
+    ],
+    "slot": 2,
+    "dir": "day10-2-0994-rotting-oranges"
+  },
+  {
+    "index": 48,
+    "day": 10,
+    "id": "45",
+    "slug": "jump-game-ii",
+    "title": "Jump Game II",
+    "difficulty": "Medium",
+    "group": "Greedy",
+    "tags": [
+      "array",
+      "dynamic-programming",
+      "greedy"
+    ],
+    "slot": 3,
+    "dir": "day10-3-0045-jump-game-ii"
+  },
+  {
+    "index": 49,
+    "day": 10,
+    "id": "55",
+    "slug": "jump-game",
+    "title": "Jump Game",
+    "difficulty": "Medium",
+    "group": "Greedy",
+    "tags": [
+      "array",
+      "dynamic-programming",
+      "greedy"
+    ],
+    "slot": 4,
+    "dir": "day10-4-0055-jump-game"
+  },
+  {
+    "index": 50,
+    "day": 10,
+    "id": "121",
+    "slug": "best-time-to-buy-and-sell-stock",
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "Easy",
+    "group": "Greedy",
+    "tags": [
+      "array",
+      "dynamic-programming"
+    ],
+    "slot": 5,
+    "dir": "day10-5-0121-best-time-to-buy-and-sell-stock"
+  },
+  {
+    "index": 51,
+    "day": 11,
+    "id": "763",
+    "slug": "partition-labels",
+    "title": "Partition Labels",
+    "difficulty": "Medium",
+    "group": "Greedy",
+    "tags": [
+      "hash-table",
+      "two-pointers",
+      "string",
+      "greedy"
+    ],
+    "slot": 1,
+    "dir": "day11-1-0763-partition-labels"
+  },
+  {
+    "index": 52,
+    "day": 11,
+    "id": "1",
+    "slug": "two-sum",
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "group": "Hashing",
+    "tags": [
+      "array",
+      "hash-table"
+    ],
+    "slot": 2,
+    "dir": "day11-2-0001-two-sum"
+  },
+  {
+    "index": 53,
+    "day": 11,
+    "id": "49",
+    "slug": "group-anagrams",
+    "title": "Group Anagrams",
+    "difficulty": "Medium",
+    "group": "Hashing",
+    "tags": [
+      "array",
+      "hash-table",
+      "string",
+      "sorting"
+    ],
+    "slot": 3,
+    "dir": "day11-3-0049-group-anagrams"
+  },
+  {
+    "index": 54,
+    "day": 11,
+    "id": "128",
+    "slug": "longest-consecutive-sequence",
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "group": "Hashing",
+    "tags": [
+      "array",
+      "hash-table",
+      "union-find"
+    ],
+    "slot": 4,
+    "dir": "day11-4-0128-longest-consecutive-sequence"
+  },
+  {
+    "index": 55,
+    "day": 11,
+    "id": "560",
+    "slug": "subarray-sum-equals-k",
+    "title": "Subarray Sum Equals K",
+    "difficulty": "Medium",
+    "group": "Hashing",
+    "tags": [
+      "array",
+      "hash-table",
+      "prefix-sum"
+    ],
+    "slot": 5,
+    "dir": "day11-5-0560-subarray-sum-equals-k"
+  },
+  {
+    "index": 56,
+    "day": 12,
+    "id": "215",
+    "slug": "kth-largest-element-in-an-array",
+    "title": "Kth Largest Element in an Array",
+    "difficulty": "Medium",
+    "group": "Heap",
+    "tags": [
+      "array",
+      "divide-and-conquer",
+      "sorting",
+      "heap-priority-queue",
+      "quickselect"
+    ],
+    "slot": 1,
+    "dir": "day12-1-0215-kth-largest-element-in-an-array"
+  },
+  {
+    "index": 57,
+    "day": 12,
+    "id": "295",
+    "slug": "find-median-from-data-stream",
+    "title": "Find Median from Data Stream",
+    "difficulty": "Hard",
+    "group": "Heap",
+    "tags": [
+      "two-pointers",
+      "design",
+      "sorting",
+      "heap-priority-queue",
+      "data-stream"
+    ],
+    "slot": 2,
+    "dir": "day12-2-0295-find-median-from-data-stream"
+  },
+  {
+    "index": 58,
+    "day": 12,
+    "id": "347",
+    "slug": "top-k-frequent-elements",
+    "title": "Top K Frequent Elements",
+    "difficulty": "Medium",
+    "group": "Heap",
+    "tags": [
+      "array",
+      "hash-table",
+      "divide-and-conquer",
+      "sorting",
+      "heap-priority-queue",
+      "bucket-sort",
+      "counting",
+      "quickselect"
+    ],
+    "slot": 3,
+    "dir": "day12-3-0347-top-k-frequent-elements"
+  },
+  {
+    "index": 59,
+    "day": 12,
+    "id": "2",
+    "slug": "add-two-numbers",
+    "title": "Add Two Numbers",
+    "difficulty": "Medium",
+    "group": "Linked Lists",
+    "tags": [
+      "linked-list",
+      "math",
+      "recursion"
+    ],
+    "slot": 4,
+    "dir": "day12-4-0002-add-two-numbers"
+  },
+  {
+    "index": 60,
+    "day": 12,
+    "id": "19",
+    "slug": "remove-nth-node-from-end-of-list",
+    "title": "Remove Nth Node From End of List",
+    "difficulty": "Medium",
+    "group": "Linked Lists",
+    "tags": [
+      "linked-list",
+      "two-pointers"
+    ],
+    "slot": 5,
+    "dir": "day12-5-0019-remove-nth-node-from-end-of-list"
+  },
+  {
+    "index": 61,
+    "day": 13,
+    "id": "21",
+    "slug": "merge-two-sorted-lists",
+    "title": "Merge Two Sorted Lists",
+    "difficulty": "Easy",
+    "group": "Linked Lists",
+    "tags": [
+      "linked-list",
+      "recursion"
+    ],
+    "slot": 1,
+    "dir": "day13-1-0021-merge-two-sorted-lists"
+  },
+  {
+    "index": 62,
+    "day": 13,
+    "id": "23",
+    "slug": "merge-k-sorted-lists",
+    "title": "Merge k Sorted Lists",
+    "difficulty": "Hard",
+    "group": "Linked Lists",
+    "tags": [
+      "linked-list",
+      "divide-and-conquer",
+      "heap-priority-queue",
+      "merge-sort",
+      "tournament-sort"
+    ],
+    "slot": 2,
+    "dir": "day13-2-0023-merge-k-sorted-lists"
+  },
+  {
+    "index": 63,
+    "day": 13,
+    "id": "24",
+    "slug": "swap-nodes-in-pairs",
+    "title": "Swap Nodes in Pairs",
+    "difficulty": "Medium",
+    "group": "Linked Lists",
+    "tags": [
+      "linked-list",
+      "recursion"
+    ],
+    "slot": 3,
+    "dir": "day13-3-0024-swap-nodes-in-pairs"
+  },
+  {
+    "index": 64,
+    "day": 13,
+    "id": "25",
+    "slug": "reverse-nodes-in-k-group",
+    "title": "Reverse Nodes in k-Group",
+    "difficulty": "Hard",
+    "group": "Linked Lists",
+    "tags": [
+      "linked-list",
+      "recursion"
+    ],
+    "slot": 4,
+    "dir": "day13-4-0025-reverse-nodes-in-k-group"
+  },
+  {
+    "index": 65,
+    "day": 13,
+    "id": "138",
+    "slug": "copy-list-with-random-pointer",
+    "title": "Copy List with Random Pointer",
+    "difficulty": "Medium",
+    "group": "Linked Lists",
+    "tags": [
+      "hash-table",
+      "linked-list"
+    ],
+    "slot": 5,
+    "dir": "day13-5-0138-copy-list-with-random-pointer"
+  },
+  {
+    "index": 66,
+    "day": 14,
+    "id": "141",
+    "slug": "linked-list-cycle",
+    "title": "Linked List Cycle",
+    "difficulty": "Easy",
+    "group": "Linked Lists",
+    "tags": [
+      "hash-table",
+      "linked-list",
+      "two-pointers",
+      "floyds-cycle-finding-algorithm"
+    ],
+    "slot": 1,
+    "dir": "day14-1-0141-linked-list-cycle"
+  },
+  {
+    "index": 67,
+    "day": 14,
+    "id": "142",
+    "slug": "linked-list-cycle-ii",
+    "title": "Linked List Cycle II",
+    "difficulty": "Medium",
+    "group": "Linked Lists",
+    "tags": [
+      "hash-table",
+      "linked-list",
+      "two-pointers",
+      "floyds-cycle-finding-algorithm"
+    ],
+    "slot": 2,
+    "dir": "day14-2-0142-linked-list-cycle-ii"
+  },
+  {
+    "index": 68,
+    "day": 14,
+    "id": "146",
+    "slug": "lru-cache",
+    "title": "LRU Cache",
+    "difficulty": "Medium",
+    "group": "Linked Lists",
+    "tags": [
+      "hash-table",
+      "linked-list",
+      "design",
+      "doubly-linked-list"
+    ],
+    "slot": 3,
+    "dir": "day14-3-0146-lru-cache"
+  },
+  {
+    "index": 69,
+    "day": 14,
+    "id": "148",
+    "slug": "sort-list",
+    "title": "Sort List",
+    "difficulty": "Medium",
+    "group": "Linked Lists",
+    "tags": [
+      "linked-list",
+      "two-pointers",
+      "divide-and-conquer",
+      "sorting",
+      "merge-sort"
+    ],
+    "slot": 4,
+    "dir": "day14-4-0148-sort-list"
+  },
+  {
+    "index": 70,
+    "day": 14,
+    "id": "160",
+    "slug": "intersection-of-two-linked-lists",
+    "title": "Intersection of Two Linked Lists",
+    "difficulty": "Easy",
+    "group": "Linked Lists",
+    "tags": [
+      "hash-table",
+      "linked-list",
+      "two-pointers"
+    ],
+    "slot": 5,
+    "dir": "day14-5-0160-intersection-of-two-linked-lists"
+  },
+  {
+    "index": 71,
+    "day": 15,
+    "id": "206",
+    "slug": "reverse-linked-list",
+    "title": "Reverse Linked List",
+    "difficulty": "Easy",
+    "group": "Linked Lists",
+    "tags": [
+      "linked-list",
+      "recursion"
+    ],
+    "slot": 1,
+    "dir": "day15-1-0206-reverse-linked-list"
+  },
+  {
+    "index": 72,
+    "day": 15,
+    "id": "234",
+    "slug": "palindrome-linked-list",
+    "title": "Palindrome Linked List",
+    "difficulty": "Easy",
+    "group": "Linked Lists",
+    "tags": [
+      "linked-list",
+      "two-pointers",
+      "stack",
+      "recursion"
+    ],
+    "slot": 2,
+    "dir": "day15-2-0234-palindrome-linked-list"
+  },
+  {
+    "index": 73,
+    "day": 15,
+    "id": "48",
+    "slug": "rotate-image",
+    "title": "Rotate Image",
+    "difficulty": "Medium",
+    "group": "Matrix",
+    "tags": [
+      "array",
+      "math",
+      "matrix"
+    ],
+    "slot": 3,
+    "dir": "day15-3-0048-rotate-image"
+  },
+  {
+    "index": 74,
+    "day": 15,
+    "id": "54",
+    "slug": "spiral-matrix",
+    "title": "Spiral Matrix",
+    "difficulty": "Medium",
+    "group": "Matrix",
+    "tags": [
+      "array",
+      "matrix",
+      "simulation"
+    ],
+    "slot": 4,
+    "dir": "day15-4-0054-spiral-matrix"
+  },
+  {
+    "index": 75,
+    "day": 15,
+    "id": "73",
+    "slug": "set-matrix-zeroes",
+    "title": "Set Matrix Zeroes",
+    "difficulty": "Medium",
+    "group": "Matrix",
+    "tags": [
+      "array",
+      "hash-table",
+      "matrix"
+    ],
+    "slot": 5,
+    "dir": "day15-5-0073-set-matrix-zeroes"
+  },
+  {
+    "index": 76,
+    "day": 16,
+    "id": "240",
+    "slug": "search-a-2d-matrix-ii",
+    "title": "Search a 2D Matrix II",
+    "difficulty": "Medium",
+    "group": "Matrix",
+    "tags": [
+      "array",
+      "binary-search",
+      "divide-and-conquer",
+      "matrix"
+    ],
+    "slot": 1,
+    "dir": "day16-1-0240-search-a-2d-matrix-ii"
+  },
+  {
+    "index": 77,
+    "day": 16,
+    "id": "3",
+    "slug": "longest-substring-without-repeating-characters",
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "group": "Sliding Window",
+    "tags": [
+      "hash-table",
+      "string",
+      "sliding-window"
+    ],
+    "slot": 2,
+    "dir": "day16-2-0003-longest-substring-without-repeating-characters"
+  },
+  {
+    "index": 78,
+    "day": 16,
+    "id": "76",
+    "slug": "minimum-window-substring",
+    "title": "Minimum Window Substring",
+    "difficulty": "Hard",
+    "group": "Sliding Window",
+    "tags": [
+      "hash-table",
+      "string",
+      "sliding-window"
+    ],
+    "slot": 3,
+    "dir": "day16-3-0076-minimum-window-substring"
+  },
+  {
+    "index": 79,
+    "day": 16,
+    "id": "239",
+    "slug": "sliding-window-maximum",
+    "title": "Sliding Window Maximum",
+    "difficulty": "Hard",
+    "group": "Sliding Window",
+    "tags": [
+      "array",
+      "queue",
+      "sliding-window",
+      "heap-priority-queue",
+      "monotonic-queue",
+      "range-minimum-maximum-query"
+    ],
+    "slot": 4,
+    "dir": "day16-4-0239-sliding-window-maximum"
+  },
+  {
+    "index": 80,
+    "day": 16,
+    "id": "438",
+    "slug": "find-all-anagrams-in-a-string",
+    "title": "Find All Anagrams in a String",
+    "difficulty": "Medium",
+    "group": "Sliding Window",
+    "tags": [
+      "hash-table",
+      "string",
+      "sliding-window"
+    ],
+    "slot": 5,
+    "dir": "day16-5-0438-find-all-anagrams-in-a-string"
+  },
+  {
+    "index": 81,
+    "day": 17,
+    "id": "20",
+    "slug": "valid-parentheses",
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "group": "Stack",
+    "tags": [
+      "string",
+      "stack",
+      "bracket-sequences"
+    ],
+    "slot": 1,
+    "dir": "day17-1-0020-valid-parentheses"
+  },
+  {
+    "index": 82,
+    "day": 17,
+    "id": "84",
+    "slug": "largest-rectangle-in-histogram",
+    "title": "Largest Rectangle in Histogram",
+    "difficulty": "Hard",
+    "group": "Stack",
+    "tags": [
+      "array",
+      "stack",
+      "monotonic-stack",
+      "range-minimum-maximum-query"
+    ],
+    "slot": 2,
+    "dir": "day17-2-0084-largest-rectangle-in-histogram"
+  },
+  {
+    "index": 83,
+    "day": 17,
+    "id": "155",
+    "slug": "min-stack",
+    "title": "Min Stack",
+    "difficulty": "Medium",
+    "group": "Stack",
+    "tags": [
+      "stack",
+      "design"
+    ],
+    "slot": 3,
+    "dir": "day17-3-0155-min-stack"
+  },
+  {
+    "index": 84,
+    "day": 17,
+    "id": "394",
+    "slug": "decode-string",
+    "title": "Decode String",
+    "difficulty": "Medium",
+    "group": "Stack",
+    "tags": [
+      "string",
+      "stack",
+      "recursion"
+    ],
+    "slot": 4,
+    "dir": "day17-4-0394-decode-string"
+  },
+  {
+    "index": 85,
+    "day": 17,
+    "id": "739",
+    "slug": "daily-temperatures",
+    "title": "Daily Temperatures",
+    "difficulty": "Medium",
+    "group": "Stack",
+    "tags": [
+      "array",
+      "stack",
+      "monotonic-stack"
+    ],
+    "slot": 5,
+    "dir": "day17-5-0739-daily-temperatures"
+  },
+  {
+    "index": 86,
+    "day": 18,
+    "id": "11",
+    "slug": "container-with-most-water",
+    "title": "Container With Most Water",
+    "difficulty": "Medium",
+    "group": "Two Pointers",
+    "tags": [
+      "array",
+      "two-pointers",
+      "greedy"
+    ],
+    "slot": 1,
+    "dir": "day18-1-0011-container-with-most-water"
+  },
+  {
+    "index": 87,
+    "day": 18,
+    "id": "15",
+    "slug": "3sum",
+    "title": "3Sum",
+    "difficulty": "Medium",
+    "group": "Two Pointers",
+    "tags": [
+      "array",
+      "two-pointers",
+      "sorting"
+    ],
+    "slot": 2,
+    "dir": "day18-2-0015-3sum"
+  },
+  {
+    "index": 88,
+    "day": 18,
+    "id": "42",
+    "slug": "trapping-rain-water",
+    "title": "Trapping Rain Water",
+    "difficulty": "Hard",
+    "group": "Two Pointers",
+    "tags": [
+      "array",
+      "two-pointers",
+      "dynamic-programming",
+      "stack",
+      "monotonic-stack"
+    ],
+    "slot": 3,
+    "dir": "day18-3-0042-trapping-rain-water"
+  },
+  {
+    "index": 89,
+    "day": 18,
+    "id": "283",
+    "slug": "move-zeroes",
+    "title": "Move Zeroes",
+    "difficulty": "Easy",
+    "group": "Two Pointers",
+    "tags": [
+      "array",
+      "two-pointers"
+    ],
+    "slot": 4,
+    "dir": "day18-4-0283-move-zeroes"
+  },
+  {
+    "index": 90,
+    "day": 18,
+    "id": "208",
+    "slug": "implement-trie-prefix-tree",
+    "title": "Implement Trie (Prefix Tree)",
+    "difficulty": "Medium",
+    "group": "Trie",
+    "tags": [
+      "hash-table",
+      "string",
+      "design",
+      "trie"
+    ],
+    "slot": 5,
+    "dir": "day18-5-0208-implement-trie-prefix-tree"
+  },
+  {
+    "index": 91,
+    "day": 19,
+    "id": "31",
+    "slug": "next-permutation",
+    "title": "Next Permutation",
+    "difficulty": "Medium",
+    "group": "Misc",
+    "tags": [
+      "array",
+      "two-pointers"
+    ],
+    "slot": 1,
+    "dir": "day19-1-0031-next-permutation"
+  },
+  {
+    "index": 92,
+    "day": 19,
+    "id": "41",
+    "slug": "first-missing-positive",
+    "title": "First Missing Positive",
+    "difficulty": "Hard",
+    "group": "Misc",
+    "tags": [
+      "array",
+      "hash-table"
+    ],
+    "slot": 2,
+    "dir": "day19-2-0041-first-missing-positive"
+  },
+  {
+    "index": 93,
+    "day": 19,
+    "id": "53",
+    "slug": "maximum-subarray",
+    "title": "Maximum Subarray",
+    "difficulty": "Medium",
+    "group": "Misc",
+    "tags": [
+      "array",
+      "divide-and-conquer",
+      "dynamic-programming"
+    ],
+    "slot": 3,
+    "dir": "day19-3-0053-maximum-subarray"
+  },
+  {
+    "index": 94,
+    "day": 19,
+    "id": "56",
+    "slug": "merge-intervals",
+    "title": "Merge Intervals",
+    "difficulty": "Medium",
+    "group": "Misc",
+    "tags": [
+      "array",
+      "sorting",
+      "quicksort"
+    ],
+    "slot": 4,
+    "dir": "day19-4-0056-merge-intervals"
+  },
+  {
+    "index": 95,
+    "day": 19,
+    "id": "75",
+    "slug": "sort-colors",
+    "title": "Sort Colors",
+    "difficulty": "Medium",
+    "group": "Misc",
+    "tags": [
+      "array",
+      "two-pointers",
+      "sorting",
+      "quicksort",
+      "bubble-sort"
+    ],
+    "slot": 5,
+    "dir": "day19-5-0075-sort-colors"
+  },
+  {
+    "index": 96,
+    "day": 20,
+    "id": "136",
+    "slug": "single-number",
+    "title": "Single Number",
+    "difficulty": "Easy",
+    "group": "Misc",
+    "tags": [
+      "array",
+      "bit-manipulation"
+    ],
+    "slot": 1,
+    "dir": "day20-1-0136-single-number"
+  },
+  {
+    "index": 97,
+    "day": 20,
+    "id": "169",
+    "slug": "majority-element",
+    "title": "Majority Element",
+    "difficulty": "Easy",
+    "group": "Misc",
+    "tags": [
+      "array",
+      "hash-table",
+      "divide-and-conquer",
+      "sorting",
+      "counting",
+      "boyer-moore-majority-vote-algorithm"
+    ],
+    "slot": 2,
+    "dir": "day20-2-0169-majority-element"
+  },
+  {
+    "index": 98,
+    "day": 20,
+    "id": "189",
+    "slug": "rotate-array",
+    "title": "Rotate Array",
+    "difficulty": "Medium",
+    "group": "Misc",
+    "tags": [
+      "array",
+      "math",
+      "two-pointers"
+    ],
+    "slot": 3,
+    "dir": "day20-3-0189-rotate-array"
+  },
+  {
+    "index": 99,
+    "day": 20,
+    "id": "238",
+    "slug": "product-of-array-except-self",
+    "title": "Product of Array Except Self",
+    "difficulty": "Medium",
+    "group": "Misc",
+    "tags": [
+      "array",
+      "prefix-sum"
+    ],
+    "slot": 4,
+    "dir": "day20-4-0238-product-of-array-except-self"
+  },
+  {
+    "index": 100,
+    "day": 20,
+    "id": "287",
+    "slug": "find-the-duplicate-number",
+    "title": "Find the Duplicate Number",
+    "difficulty": "Medium",
+    "group": "Misc",
+    "tags": [
+      "array",
+      "two-pointers",
+      "binary-search",
+      "bit-manipulation",
+      "pigeonhole-principle",
+      "floyds-cycle-finding-algorithm"
+    ],
+    "slot": 5,
+    "dir": "day20-5-0287-find-the-duplicate-number"
+  }
+]
